@@ -17,12 +17,13 @@ public class MyListener implements Listener {
 }
 ```
 
-### Subscribing a listener
+### Subscribing and unsubscribing a listener
 
-To subscribe a listener, you use the a instance of `Sees` and use the `subscribe` method.
+To subscribe or unsubscribe a listener, you use an instance of `Sees` and use the `subscribe` or `unsubscribe`
+method.
 
 1. Get the default instance of `Sees` (or create a new instance).
-2. Subscribe a listener.
+2. Subscribe or unsubscribe a listener.
 3. Done.
 
 ```java
@@ -32,8 +33,13 @@ public class Main {
         // Get the default instance of `Sees`.
         Sees sees = Sees.getInstance();
 
+        MyListener listener = new MyListener();
+
         // Subscribe a listener.
-        sees.subscribe(new MyListener());
+        sees.subscribe(listener);
+
+        // Unsubscribe a listener.
+        sees.unsubscribe(listener);
     }
 }
 ```
