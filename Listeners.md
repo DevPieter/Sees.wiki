@@ -16,3 +16,24 @@ public class MyListener implements Listener {
     }
 }
 ```
+
+### Subscribing a listener
+
+To subscribe a listener, you use the a instance of `Sees` and use the `subscribe` method.
+
+1. Get the default instance of `Sees` (or create a new instance).
+2. Subscribe a listener.
+3. Done.
+
+```java
+public class Main {
+    public static void main(String[] args) {
+
+        // Get the default instance of `Sees`.
+        Sees sees = Sees.getInstance();
+
+        // Subscribe a listener.
+        sees.subscribe(new MyListener());
+    }
+}
+```
