@@ -1,6 +1,6 @@
-### Creating a new listener
+### Creating a listener
 
-To create a new listener, you create a new class and implement the `Listener` interface.
+To create a listener, you create a class and implement the `Listener` interface.
 
 1. Create a new class.
 2. Implement the `Listener` interface.
