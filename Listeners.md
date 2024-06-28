@@ -10,6 +10,7 @@ To create a listener, you create a class and implement the `Listener` interface.
 
 ```java
 public class MyListener implements Listener {
+
     @EventListener
     public void onMyEvent(MyEvent event) {
         System.out.println(event.getMessage());
