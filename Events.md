@@ -30,7 +30,7 @@ You can also create an event using records. Just create a record and implement t
 3. Done.
 
 ```java
-record MyRecordEvent(String message) implements Event {
+public record MyRecordEvent(String message) implements Event {
 }
 ```
 
