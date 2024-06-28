@@ -44,6 +44,7 @@ To call an event, you use an instance of `Sees` and use the `call` method.
 
 ```java
 public class Main {
+
     public static void main(String[] args) {
 
         // Get the default instance of `Sees`.
