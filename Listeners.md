@@ -29,6 +29,7 @@ method.
 
 ```java
 public class Main {
+
     public static void main(String[] args) {
 
         // Get the default instance of `Sees`.
