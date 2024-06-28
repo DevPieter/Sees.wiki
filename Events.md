@@ -8,6 +8,7 @@ It's easy to create an event. Just create a class and implement the `Event` inte
 
 ```java
 public class MyEvent implements Event {
+
     private final String message;
 
     public MyEvent(String message) {
@@ -29,7 +30,7 @@ You can also create an event using records. Just create a record and implement t
 3. Done.
 
 ```java
-public record MyRecordEvent(String message) implements Event {
+record MyRecordEvent(String message) implements Event {
 }
 ```
 
@@ -49,7 +50,7 @@ public class Main {
         Sees sees = Sees.getInstance();
 
         // Call an event.
-        boolean cancelled = sees.call(new MyEvent("Hello", "World!"));
+        boolean cancelled = sees.call(new MyEvent("Hello, World! from MyEvent"));
     }
 }
 ```
